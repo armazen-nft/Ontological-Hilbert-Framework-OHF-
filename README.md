@@ -77,3 +77,29 @@ Reed & Simon (1980). Methods of Modern Mathematical Physics I.
 Liu et al. (2025). POET. arXiv:2506.08001.
 Ricci et al. (2025). λ-Orthogonality. arXiv:2509.16664.
 Bartlett et al. (2017/2025). Rademacher bounds.
+
+## Implementação de Referência (Python)
+
+Este repositório agora inclui um núcleo executável em Python:
+
+- `ohf/core.py` com `OHFSubspace`, `OHFGovernance` e `sgd_project_phi` (Algoritmo 1).
+- `examples/consensus_3agents.py` com o protótipo multiagente simples (3 agentes).
+- `tests/test_ohf_core.py` com verificações de invariância pública e bound de norma.
+
+### Instalação local
+
+```bash
+pip install -e .
+```
+
+### Exemplo rápido
+
+```bash
+python examples/consensus_3agents.py
+```
+
+### Testes
+
+```bash
+pytest -q
+```
